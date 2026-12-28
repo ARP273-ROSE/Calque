@@ -32,7 +32,8 @@
     "logo_256.png",
     "logo_512.png",
     "logo_1024.png",
-    "docs"
+    "docs",
+    "racines_tls.crt"
   ],
   "requirements": "requirements.txt",
   "pip": [],
@@ -71,8 +72,11 @@
     "tests/test_textes_en_dur.py",
     "tests/test_kit.py",
     "tests/test_fenetre.py",
-    "tests/test_signature_maj.py"
+    "tests/test_signature_maj.py",
+    "tests/test_certificats.py",
+    "tests/test_maj_non_verifiee.py"
   ],
   "release_unique": true,
-  "cle_publique_maj": "kHjUuLfq9BPw5+cmaBXwqFGMR4J9Jq5r0wBQLybZN0s="
+  "cle_publique_maj": "kHjUuLfq9BPw5+cmaBXwqFGMR4J9Jq5r0wBQLybZN0s=",
+  "racines_tls": "racines_tls.crt"
 }
